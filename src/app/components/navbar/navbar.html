@@ -1,0 +1,45 @@
+<header class="navbar">
+  <!-- Línea energética superior -->
+  <div class="energy-line"></div>
+
+  <!-- Fondo full width -->
+  <div class="navbar-bg">
+
+    <!-- Contenido centrado -->
+    <div class="navbar-core">
+
+      <!-- Marca -->
+      <div class="brand">
+        <div class="orb"></div>
+        <a routerLink="/" (click)="closeMenu()">Juan Carlos Chuquipoma</a>
+      </div>
+
+      <!-- Navegación -->
+      <nav class="nav-links" [class.open]="menuOpen">
+        <a routerLink="/" (click)="closeMenu()" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+          Inicio
+        </a>
+        <a routerLink="/about" (click)="closeMenu()" routerLinkActive="active">
+          Sobre mí
+        </a>
+        <a routerLink="/stack" (click)="closeMenu()" routerLinkActive="active">
+          Stack
+        </a>
+        <a routerLink="/projects" (click)="closeMenu()" routerLinkActive="active">
+          Proyectos
+        </a>
+        <a routerLink="/contact" (click)="closeMenu()" class="cta">
+          Contacto
+        </a>
+      </nav>
+
+      <!-- Botón menú mobile -->
+      <button class="menu-btn" (click)="toggleMenu()" aria-label="Abrir menú">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+
+    </div>
+  </div>
+</header>

@@ -1,1 +1,30 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  /* Colores */
+  --bg-main: #070b14;
+  --bg-soft: rgba(255,255,255,0.03);
+  --border-soft: rgba(255,255,255,0.08);
+
+  --primary: #4fd1ff;
+  --secondary: #7c7cff;
+
+  --text-main: #e5e7eb;
+  --text-muted: #94a3b8;
+
+  /* Layout */
+  --max-width: 1300px;
+  --radius-lg: 18px;
+  --blur-lg: blur(18px);
+
+  /* Animaciones */
+  --transition-main: 0.35s ease;
+}
+
+
+body {
+  margin: 0;
+  background: #0b0f1a;
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+}
+

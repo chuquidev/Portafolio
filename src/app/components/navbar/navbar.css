@@ -1,0 +1,289 @@
+:root {
+  --bg: #070b14;
+  --glass: rgba(255,255,255,0.06);
+  --primary: #4fd1ff;
+  --secondary: #7c7cff;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+}
+
+/* =========================================================
+   NAVBAR BASE (FULL WIDTH)
+========================================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 9999;
+  animation: navbarEnter 0.8s ease forwards;
+}
+
+/* Línea energética superior */
+.energy-line {
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary),
+    var(--secondary),
+    var(--primary),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: flow 4s linear infinite;
+}
+
+/* Fondo full width */
+.navbar-bg {
+  width: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(7,11,20,0.95),
+    rgba(7,11,20,0.7)
+  );
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Contenido centrado */
+.navbar-core {
+  max-width: 1300px;
+  margin: auto;
+  padding: 1.1rem 2.2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative;
+}
+
+/* =========================================================
+   BRAND
+========================================================= */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.orb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--primary), transparent 60%);
+  box-shadow:
+    0 0 10px var(--primary),
+    0 0 25px rgba(79,209,255,0.6);
+  animation: orbPulse 2.5s infinite;
+}
+
+.brand a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   LINKS DESKTOP
+========================================================= */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Hover principal */
+.nav-links a:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+  text-shadow: 0 0 8px rgba(79,209,255,0.6);
+}
+
+/* Subrayado animado */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--primary),
+    var(--secondary),
+    var(--primary)
+  );
+  transform: translateX(-50%);
+  transition: width 0.35s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 110%;
+}
+
+/* Efecto energía */
+.nav-links a::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(79,209,255,0.25),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover::before {
+  opacity: 1;
+}
+
+/* =========================================================
+   CTA (CONTACTO)
+========================================================= */
+.cta {
+  padding: 0.4rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary)
+  );
+  color: #070b14;
+  box-shadow:
+    0 0 10px rgba(79,209,255,0.6),
+    0 0 30px rgba(124,124,255,0.4);
+  transform: translateY(-2px) scale(1.02);
+}
+
+/* =========================================================
+   BOTÓN MOBILE
+========================================================= */
+.menu-btn {
+  display: none;
+  width: 44px;
+  height: 44px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px;
+  cursor: pointer;
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 6px;
+
+  z-index: 10001;
+}
+
+.menu-btn .line {
+  width: 22px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--primary),
+    var(--secondary)
+  );
+  border-radius: 2px;
+  box-shadow: 0 0 6px rgba(79,209,255,0.6);
+}
+
+/* Hover botón */
+.menu-btn:hover {
+  box-shadow: 0 0 12px rgba(79,209,255,0.5);
+}
+
+.menu-btn:hover .line {
+  box-shadow: 0 0 10px rgba(79,209,255,0.9);
+}
+
+/* =========================================================
+   MOBILE – MENÚ FULLSCREEN
+========================================================= */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+
+    background: radial-gradient(
+      circle at top,
+      #0b1020,
+      #070b14 70%
+    );
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.96);
+    transition: all 0.4s ease;
+
+    z-index: 10000;
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1);
+  }
+
+  .nav-links a {
+    font-size: 1.3rem;
+  }
+
+  .cta {
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
+  }
+}
+
+/* =========================================================
+   ANIMACIONES
+========================================================= */
+@keyframes orbPulse {
+  0% { box-shadow: 0 0 8px var(--primary); }
+  50% { box-shadow: 0 0 18px var(--primary); }
+  100% { box-shadow: 0 0 8px var(--primary); }
+}
+
+@keyframes flow {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+
+@keyframes navbarEnter {
+  from { opacity: 0; transform: translateY(-18px); }
+  to { opacity: 1; transform: translateY(0); }
+}

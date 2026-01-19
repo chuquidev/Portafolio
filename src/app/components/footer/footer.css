@@ -1,0 +1,176 @@
+:root {
+  --bg: #070b14;
+  --primary: #4fd1ff;
+  --secondary: #7c7cff;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+}
+
+/* FOOTER BASE */
+.footer {
+  width: 100%;
+  margin-top: 6rem;
+  position: relative;
+}
+
+/* Línea energética */
+.footer-energy {
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary),
+    var(--secondary),
+    var(--primary),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: energyFlow 4s linear infinite;
+}
+
+/* Fondo */
+.footer-bg {
+  background: linear-gradient(
+    to top,
+    rgba(7,11,20,0.95),
+    rgba(7,11,20,0.7)
+  );
+  backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Contenido */
+.footer-core {
+  max-width: 1300px;
+  margin: auto;
+  padding: 4rem 2.5rem;
+
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr;
+  gap: 3.5rem;
+}
+
+/* ================= BRAND ================= */
+.footer-brand {
+  max-width: 420px;
+}
+
+.brand-orb {
+  width: 14px;
+  height: 14px;
+  margin-bottom: 0.8rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--primary), transparent 60%);
+  box-shadow:
+    0 0 10px var(--primary),
+    0 0 25px rgba(79,209,255,0.6);
+  animation: orbPulse 2.5s infinite;
+}
+
+.footer-brand h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.footer-brand p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 1.4rem;
+}
+
+/* Redes */
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  border: 1px solid rgba(79,209,255,0.35);
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: var(--primary);
+  color: #070b14;
+  box-shadow: 0 0 15px rgba(79,209,255,0.6);
+}
+
+/* ================= NAVEGACIÓN ================= */
+.footer-nav h4,
+.footer-contact h4 {
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--primary);
+}
+
+.footer-nav a {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--text);
+}
+
+/* ================= CONTACTO ================= */
+.footer-contact p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.footer-contact a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.footer-cta:hover {
+  transform: translateY(-3px);
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.75rem;
+  color: #64748b;
+  background: #05080f;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-core {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+}
+
+/* Animaciones */
+@keyframes energyFlow {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+
+@keyframes orbPulse {
+  0% { box-shadow: 0 0 8px var(--primary); }
+  50% { box-shadow: 0 0 18px var(--primary); }
+  100% { box-shadow: 0 0 8px var(--primary); }
+}
