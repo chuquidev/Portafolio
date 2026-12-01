@@ -1,44 +1,28 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
-
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
-
-# Node
+# dependencies
 /node_modules
-npm-debug.log
-yarn-error.log
-
-# IDEs and editors
+# next
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+# env
+.env*
+!.env.example
+# misc
+.DS_Store
+npm-debug.log*
+# editors
 .idea/
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
-
-# Visual Studio Code
 .vscode/*
 !.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-!.vscode/mcp.json
-.history/*
+# legacy Angular backup (build outputs)
+/_angular-legacy/node_modules
+/_angular-legacy/dist
+/_angular-legacy/.angular
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
-__screenshots__/
+# previews temporales
+/_preview/
 
-# System files
-.DS_Store
-Thumbs.db
+# temporales de la migración
+/_to_delete/
+/public/public/
