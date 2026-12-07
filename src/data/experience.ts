@@ -7,8 +7,8 @@ export const experience: ExperienceItem[] = [
     role: "Desarrollador móvil",
     period: "Oct 2026 – Dic 2026",
     responsibilities: [
-      "USAT: desarrollador móvil de la app institucional en producción (Android, iOS y Huawei), en un equipo ágil por sprints.",
-      "InMove: desarrollo full stack en Flutter, Node.js y Angular, con el módulo de agentes de seguridad.",
+      "Desarrollo móvil de una aplicación en producción (Android, iOS y Huawei): creación de nuevos componentes e interfaces, en un equipo ágil con entregas por sprints.",
+      "Desarrollo full stack con Flutter, Node.js y Angular: nuevos componentes, interfaces y funcionalidades para el módulo de agentes de seguridad de una plataforma.",
     ],
     stack: ["Flutter", "Node.js", "Angular"],
   },
