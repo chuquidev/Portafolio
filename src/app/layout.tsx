@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: `${site.name} · ${site.brand}`,
   authors: [{ name: site.name, url: siteUrl }],
-  keywords: ["Software Engineer", "Full Stack Developer", "Mobile Developer", "React Developer", "Next.js Developer", "Backend Developer", "Ingeniero de Sistemas", "Chiclayo"],
+  keywords: ["Software Developer", "Full Stack Developer", "Mobile Developer", "React Developer", "Next.js Developer", "Backend Developer", "Ingeniero de Sistemas", "Chiclayo"],
   alternates: { canonical: "/" },
   openGraph: { type: "website", locale: "es_PE", url: siteUrl, siteName: site.name, title, description: site.description },
   twitter: { card: "summary_large_image", title, description: site.description },

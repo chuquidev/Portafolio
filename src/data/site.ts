@@ -1,7 +1,7 @@
 export const site = {
   name: "Juan Carlos Chuquipoma",
   brand: "chuquidev",
-  role: "Software Engineer",
+  role: "Software Developer",
   headline: "Full Stack & Mobile Developer",
   tagline:
     "Transformo ideas en soluciones digitales mediante arquitecturas escalables, experiencias intuitivas y tecnología moderna.",

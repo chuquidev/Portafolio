@@ -7,8 +7,8 @@ export const experience: ExperienceItem[] = [
     role: "Desarrollador móvil",
     period: "Oct 2026 – Dic 2026",
     responsibilities: [
-      "Desarrollo móvil de una aplicación en producción (Android, iOS y Huawei): creación de nuevos componentes e interfaces, en un equipo ágil con entregas por sprints.",
-      "Desarrollo full stack con Flutter, Node.js y Angular: nuevos componentes, interfaces y funcionalidades para el módulo de agentes de seguridad de una plataforma.",
+      "Desarrollo móvil de una aplicación en producción: creación de nuevos componentes e interfaces, en un equipo ágil con entregas por sprints.",
+      "Desarrollo full stack con Flutter, Node.js y Angular: nuevos componentes, interfaces y funcionalidades para el módulo de una plataforma.",
     ],
     stack: ["Flutter", "Node.js", "Angular"],
   },
@@ -28,7 +28,7 @@ export const experience: ExperienceItem[] = [
     role: "Analista Programador",
     period: "Ago 2025 – Dic 2025",
     responsibilities: [
-      "Desarrollo de sistemas web a medida para la gestión empresarial: un sistema de gestión de pagos para una urbanización, construido con Laravel y Vue.",
+      "Desarrollo de sistemas web a medida para la gestión empresarial: un sistema de gestión de pagos para una urbanización, construido con Laravel, Vue y PostgreSQL.",
       "Sistema de mantenimiento de flotas, desarrollado con Django, Vue y PostgreSQL.",
     ],
     stack: ["Laravel", "Vue.js", "Django", "PostgreSQL"],

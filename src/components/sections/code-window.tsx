@@ -11,7 +11,7 @@ const m = "text-muted"; // signos
 const lines: Tok[][] = [
   [["const ", k], ["dev", ""], [" = {", m]],
   [["  nombre", p], [": ", m], ['"Juan Carlos Chuquipoma"', s], [",", m]],
-  [["  rol", p], [": ", m], ['"Software Engineer"', s], [",", m]],
+  [["  rol", p], [": ", m], ['"Software Developer"', s], [",", m]],
   [["  lugar", p], [": ", m], ['"Chiclayo, Perú"', s], [",", m]],
   [["  lenguajes", p], [": [", m], ['"Java"', s], [", ", m], ['"TypeScript"', s], [", ", m], ['"PHP"', s], [", ", m], ['"Python"', s], ["],", m]],
   [["  frameworks", p], [": [", m], ['"Spring Boot"', s], [", ", m], ['"Laravel"', s], [", ", m], ['"Angular"', s], [", ", m], ['"Flutter"', s], ["],", m]],
