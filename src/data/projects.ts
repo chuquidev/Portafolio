@@ -56,7 +56,7 @@ export const projects: Project[] = [
   {
     slug: "wjl",
     image: "/projects/wjl.webp",
-    imageAlt: "Portada de Turismo WJL con el servicio de transporte de pasajeros y encomiendas",
+    imageAlt: "Portada de Turismo WJL: transporte de pasajeros y encomiendas entre Huarmaca, Olmos, Chiclayo y Lima",
     cover: "wjl",
     title: "WJL · Uniendo Familias",
     domain: "turismowjl.com",
